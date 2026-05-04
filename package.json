@@ -1,0 +1,10 @@
+{
+  "name": "rename-screenshot",
+  "version": "1.0.0",
+  "description": "Rename image files in the current directory using each file's last modified timestamp.",
+  "bin": {
+    "rename-screenshot": "index.js"
+  },
+  "type": "commonjs",
+  "license": "MIT"
+}
